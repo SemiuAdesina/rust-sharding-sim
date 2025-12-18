@@ -1,0 +1,10 @@
+[package]
+name = "rust-sharding-sim"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# No dependencies needed
+
+# --- ADD THIS LINE BELOW ---
+[workspace]
