@@ -28,7 +28,7 @@ This project simulates the architecture of a Layer 1 Blockchain to demonstrate s
 > **Analysis:** The test scenario involved **100% Cross-Shard Transactions** (Alice in Shard 1 sending to Charlie in Shard 3). This forces the Sharded network to perform double the work (Receipt Generation + Settlement). Despite this heavy overhead, the Sharded architecture still outperformed the Traditional one due to parallel execution.
 
 ## 🛠 How It Works (The Architecture)
-### Architecture Diagram
+### 🏛 Architecture Visualization
 Here is the visualization of the Cross-Shard "Receipt" lifecycle simulated in this project:
 
 ```mermaid
